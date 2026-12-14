@@ -25,8 +25,8 @@ I combine real B2B operations experience with modern AI APIs and web technologie
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 Applied AI & Automation</h3>
-      <p>Multi-AI workflows, Human-in-the-Loop validation pipelines, automated prospecting tools, and API quota-aware prototypes built on lean budgets.</p>
-      <p><code>Python</code> · <code>Gemini / LLM APIs</code> · <code>Prompt Engineering</code> · <code>Automation</code></p>
+      <p>Spatial asset-intelligence pipelines, entity-resolution graphs, automated field workflows, and production B2B systems engineered from real-world operations.</p>
+      <p><code>Python</code> · <code>AI Systems</code> · <code>Workflow Automation</code> · <code>Data Engineering</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Practical Web & B2B Tools</h3>
@@ -42,7 +42,7 @@ I combine real B2B operations experience with modern AI APIs and web technologie
     </td>
     <td width="50%" valign="top">
       <h3>🧭 How I Work</h3>
-      <p>I break complex operational problems into small, testable steps—prioritizing clarity, privacy by design, and working prototypes over unnecessary complexity.</p>
+      <p>I break complex operational problems into testable components—prioritizing clarity, data integrity, and production execution over unnecessary complexity.</p>
       <p><code>End-to-End Ownership</code> · <code>Pragmatic Execution</code> · <code>Fast Learner</code></p>
     </td>
   </tr>
@@ -55,10 +55,10 @@ I combine real B2B operations experience with modern AI APIs and web technologie
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🛰️ Orbiqor (Private Repo) — Flagship Prototype</h3>
-      <p><strong>Commercial HVAC Prospecting & Multi-AI Validation Tool</strong></p>
-      <p>AI-powered B2B prospecting prototype built on free-tier geolocation and AI APIs. Automates commercial rooftop equipment detection (>80% hit rate), lead pre-filtering, real-time API quota health monitoring, Human-in-the-Loop validation, and client-ready PDF exports.</p>
-      <p><code>Python</code> · <code>AI APIs</code> · <code>Geolocation</code> · <code>Human-in-the-Loop</code> · <code>PDF Reports</code></p>
+      <h3>🛰️ Orbiqor (Private Repo) — Commercial HVAC Asset Intelligence Platform</h3>
+      <p><strong>Enterprise Geospatial Telemetry, Corporate Ownership Graphs &amp; B2B Revenue Engine</strong></p>
+      <p>Full-stack B2B commercial intelligence platform engineered from 17+ years of HVAC field and estimating operations. Unifies high-resolution aerial rooftop telemetry, county-scale property &amp; permit feeds, and multi-registry entity resolution to isolate commercial buildings, inventory rooftop packaged units (RTUs), unmask holding-company LLC portfolios, rank facility decision-makers, and generate executive client-ready technical dossiers.</p>
+      <p><code>Geospatial Intelligence</code> · <code>Computer Vision</code> · <code>Ownership Graph</code> · <code>Permit Signals</code> · <code>Executive PDF</code></p>
     </td>
   </tr>
   <tr>
