@@ -56,36 +56,51 @@ I combine real B2B operations experience with modern AI APIs and web technologie
   <tr>
     <td colspan="2" valign="top">
       <h3>🛰️ Orbiqor (Private Repo) — Commercial HVAC Asset Intelligence Platform</h3>
-      <p><strong>Enterprise Geospatial Telemetry, Corporate Ownership Graphs &amp; B2B Revenue Engine</strong></p>
+      <p><strong>Commercial Product · Active Pilot</strong> · <em>Enterprise Geospatial Telemetry, Corporate Ownership Graphs &amp; B2B Revenue Engine</em></p>
       <p>Full-stack B2B commercial intelligence platform engineered from 17+ years of HVAC field and estimating operations. Unifies high-resolution aerial rooftop telemetry, county-scale property &amp; permit feeds, and multi-registry entity resolution to isolate commercial buildings, inventory rooftop packaged units (RTUs), unmask holding-company LLC portfolios, rank facility decision-makers, and generate executive client-ready technical dossiers.</p>
+      <p><em>Private codebase (commercial product) — architecture overview, screenshots, or live walkthrough available upon request.</em></p>
       <p><code>Geospatial Intelligence</code> · <code>Computer Vision</code> · <code>Ownership Graph</code> · <code>Permit Signals</code> · <code>Executive PDF</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Goanarchy/LibroIA">🎙️ LibroIA</a></h3>
+      <p><strong>Applied AI · Audio-First Editorial PWA</strong></p>
+      <p>Conversational voice-interview platform that turns spoken memories and ideas into structured manuscripts, chapter drafts, cover art, and KDP-ready PDF/EPUB exports using a background multi-agent editorial pipeline.</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>React 19</code> · <code>Whisper</code> · <code>Gemini / Groq</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Goanarchy/NEXA-Mega-Dashboard">📡 NEXA Mega-Dashboard</a></h3>
+      <p><strong>Multi-Source Telemetry &amp; Council AI Terminal</strong></p>
+      <p>Unified market, on-chain, mining, events, and CEX flow intelligence terminal powered by automated data pipelines and multi-model Council AI synthesis.</p>
+      <p><code>JavaScript</code> · <code>Python</code> · <code>Council AI</code> · <code>Data Pipelines</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Goanarchy/Watchdogs-NJ-Civic-Analytics">🏛️ Watchdogs Media · Civic Lab</a></h3>
-      <p><strong>NJ Civic Intelligence & Legislative Analytics</strong></p>
-      <p><a href="https://goanarchy.github.io/Watchdogs-NJ-Civic-Analytics/">🌐 Live App</a> · EN/ES analytics platform covering all 120 NJ legislators, 11,475 bills, NJ ELEC campaign finance, and US Census ACS 2024 5-Year district data.</p>
+      <p><strong>Client Project · NJ Civic Intelligence &amp; Legislative Analytics</strong></p>
+      <p><a href="https://goanarchy.github.io/Watchdogs-NJ-Civic-Analytics/">🌐 Live App</a> · Bilingual (EN/ES) analytics platform built for a real B2B client, covering all 120 NJ legislators, 11,475 bills, NJ ELEC campaign finance, and US Census ACS 2024 5-Year district data.</p>
       <p><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>NJ ELEC</code> · <code>GitHub Pages</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Goanarchy/HVAC-StockPro">❄️ HVAC StockPro 1.0</a></h3>
-      <p><strong>Local-First Warehouse Inventory & Job Costing</strong></p>
-      <p>Single-file offline HTML & Node.js/Excel inventory manager for HVAC teams featuring weighted-average costing, instant PDF job receipts, and zero-loss snapshots.</p>
+      <p><strong>Client Project · Local-First Warehouse Inventory &amp; Job Costing</strong></p>
+      <p>Single-file offline HTML &amp; Node.js/Excel inventory manager built for a real HVAC company, featuring weighted-average costing, instant PDF job receipts, and zero-loss snapshots.</p>
       <p><code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Node.js</code> · <code>ExcelJS</code> · <code>jsPDF</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Goanarchy/HVAC-Project-Catcher-Plus">📐 HVAC Project Catcher Plus</a></h3>
-      <p><strong>HVAC Budgeting & Value Engineering Tool</strong></p>
-      <p>Estimating and quoting tool tailored for NJ HVAC contractors, supporting EN/ES workflows, bidding calculations, sales tax handling, and value engineering comparisons.</p>
+      <p><strong>HVAC Budgeting &amp; Value Engineering Tool</strong></p>
+      <p><a href="https://goanarchy.github.io/HVAC-Project-Catcher-Plus/">🌐 Live Demo</a> · Estimating and quoting tool tailored for NJ HVAC contractors, supporting EN/ES workflows, bidding calculations, sales tax handling, and value engineering comparisons.</p>
       <p><code>JavaScript</code> · <code>Offline-First</code> · <code>HVAC</code> · <code>Quoting</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Goanarchy/SBBT">💼 SBBT (Budget Tool)</a></h3>
-      <p><strong>Zero-Dependency Small Business Financial Suite</strong></p>
-      <p>Local-first financial tool (EN/ES) for project budgets, cash-flow tracking, and automated Excel reporting—built for small businesses without subscription bloat.</p>
+      <p><strong>Client Project · Zero-Dependency Small Business Financial Suite</strong></p>
+      <p>Local-first financial tool (EN/ES) built for a real HVAC/B2B client for project budgets, cash-flow tracking, GAAP balance sheets, and automated Excel reporting without subscription bloat.</p>
       <p><code>JavaScript</code> · <code>Local-First</code> · <code>Cash Flow</code> · <code>Excel Export</code></p>
     </td>
   </tr>
